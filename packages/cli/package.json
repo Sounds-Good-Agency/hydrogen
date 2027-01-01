@@ -32,7 +32,7 @@
     "@shopify/remix-oxygen": "^1.0.7"
   },
   "dependencies": {
-    "@graphql-codegen/cli": "3.3.1",
+    "@graphql-codegen/cli": "8.0.1",
     "@oclif/core": "2.1.4",
     "@remix-run/dev": "1.15.0",
     "@shopify/cli-kit": "3.46.3",
